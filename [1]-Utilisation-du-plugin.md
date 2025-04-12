@@ -7,3 +7,7 @@ Ensuite, mettez le dans votre dossier plugins et le tour est joué !
 > N'oubliez pas de télécharger les 2 dépendances de modkit (AAMenu.dll, Modkit.dll). Pour les télécharger, veuillez [Cliquez ici](https://github.com/Aarnow/NovaLife_ModKit-Releases/releases).
 
 ## [✔️] Options en jeu
+
+En jeu, vous disposerez de plusieurs options. Voici ses options:
+
+**Commende /adminchat est la touche F11**
