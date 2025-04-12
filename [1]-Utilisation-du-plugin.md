@@ -11,3 +11,10 @@ Ensuite, mettez le dans votre dossier plugins et le tour est joué !
 En jeu, vous disposerez de plusieurs options. Voici ses options:
 
 **Commende /adminchat est la touche F11**
+
+<img src="https://github.com/Robocnop/NovaAdminsChat/blob/main/Images/Wiki/Capture%20d'%C3%A9cran%202025-04-12%20180315.png">
+
+>**Infos:**
+> En entrant la commande /adminchat ou en appuyant sur F11, vous aurez cette interface qui vous proposera d'envoyer un message dans un canal réservé aux admins et que seuls les admins peuvent voir.
+>
+> <i>Le plugin affiche le pseudo Steam de l'Admin afin de pouvoir plus facilement le reconnaître.</i>
