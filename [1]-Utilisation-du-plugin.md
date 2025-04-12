@@ -29,4 +29,6 @@ En jeu, vous disposerez de plusieurs options. Voici ses options:
 Le plugin dispose d'une config en **.JSON** qui est modifiable selon vos envies.
 Je vais parcourir avec vous cette config.
 
+<img src="https://github.com/Robocnop/NovaAdminsChat/blob/main/Images/Wiki/Capture%20d%E2%80%99%C3%A9cran%202025-04-12%20181054.png">
+
 
