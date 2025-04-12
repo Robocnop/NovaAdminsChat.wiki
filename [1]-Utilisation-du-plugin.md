@@ -39,3 +39,7 @@ Je vais parcourir avec vous cette config.
 >
 > <img src="https://github.com/Robocnop/NovaAdminsChat/blob/main/Images/Wiki/Capture%20d'%C3%A9cran%202025-04-12%20181930.png">
 >
+
+## [🔚] Note de fin
+
+Voilà, le plugin est enfin prêt et configuré ! Si vous avez des questions, n'hésitez pas à aller consulter la section **Q&A** d'abord avant de me ping sur Discord. Merci ;)
