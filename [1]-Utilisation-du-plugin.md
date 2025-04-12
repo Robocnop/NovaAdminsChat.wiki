@@ -23,3 +23,10 @@ En jeu, vous disposerez de plusieurs options. Voici ses options:
 > <img src="https://github.com/Robocnop/NovaAdminsChat/blob/main/Images/Wiki/Capture%20d'%C3%A9cran%202025-04-12%20180530.png">
 >
 > <i>Le plugin affiche le pseudo Steam de l'Admin afin de pouvoir plus facilement le reconnaître.</i>
+
+## [⚙️] Configuration JSON
+
+Le plugin dispose d'une config en **.JSON** qui est modifiable selon vos envies.
+Je vais parcourir avec vous cette config.
+
+
