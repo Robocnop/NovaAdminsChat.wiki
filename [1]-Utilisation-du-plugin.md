@@ -31,10 +31,10 @@ Je vais parcourir avec vous cette config.
 
 <img src="https://github.com/Robocnop/NovaAdminsChat/blob/main/Images/Wiki/Capture%20d%E2%80%99%C3%A9cran%202025-04-12%20181054.png">
 >**Infos:**
-> En entrant la commande /adminchat ou en appuyant sur F11, vous aurez cette interface qui vous proposera d'envoyer un message dans un canal réservé aux admins et que seuls les admins peuvent voir.
+> Ici vous pouvez tous simplement implémenter votre webhook afin de loger tous se qui se dit dans le chat admin.
 >
 > Exemple:
 >
 >
-> <img src="https://github.com/Robocnop/NovaAdminsChat/blob/main/Images/Wiki/Capture%20d'%C3%A9cran%202025-04-12%20180530.png">
+> <img src="https://github.com/Robocnop/NovaAdminsChat/blob/main/Images/Wiki/Capture%20d'%C3%A9cran%202025-04-12%20181930.png">
 >
