@@ -17,4 +17,9 @@ En jeu, vous disposerez de plusieurs options. Voici ses options:
 >**Infos:**
 > En entrant la commande /adminchat ou en appuyant sur F11, vous aurez cette interface qui vous proposera d'envoyer un message dans un canal réservé aux admins et que seuls les admins peuvent voir.
 >
+> Exemple:
+>
+>
+> <img src="https://github.com/Robocnop/NovaAdminsChat/blob/main/Images/Wiki/Capture%20d'%C3%A9cran%202025-04-12%20180530.png">
+>
 > <i>Le plugin affiche le pseudo Steam de l'Admin afin de pouvoir plus facilement le reconnaître.</i>
