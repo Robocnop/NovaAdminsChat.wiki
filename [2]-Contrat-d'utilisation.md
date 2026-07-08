@@ -8,15 +8,15 @@ Vous pouvez partager ce projet, que ce soit la version originale ou une version 
 
 Cela signifie que si vous décidez d'apporter vos propres modifications et de les redistribuer, vous devez mentionner mon travail et me reconnaître comme la personne ayant initié ce projet. Cela respecte l'esprit du logiciel libre tout en valorisant les efforts qui ont été investis.
 
-Pour plus de détails, vous pouvez consulter le texte complet de la licence ici : [GNU GPL v3](https://github.com/Robocnop/AdminServicesNotifier/blob/main/LICENSE)
+Pour plus de détails, vous pouvez consulter le texte complet de la licence ici : [GNU GPL v3](https://github.com/Robocnop/NovaAdminsChat/blob/main/LICENSE)
 
 Merci de respecter ces principes afin de contribuer à une communauté de partage ouverte et respectueuse ! 😊
 
-## [⚠️] Attention
+## [ℹ️] Transparence
 
-Ce plugin possède un webhook intégré par les développeurs afin de pouvoir recevoir des données analytiques. (**Par qui est utilisé le plugin**).
+Ce plugin **n'envoie aucune donnée** de votre serveur vers l'extérieur, à deux exceptions près, toutes deux visibles dans le code source :
 
-Exemple visuel:
+- **Votre propre webhook Discord** (`WebhookUrl`) : les messages du chat admin y sont relayés **uniquement si vous le configurez** vous-même.
+- **La vérification de mise à jour** (`CheckForUpdates`) : au démarrage, le plugin consulte l'API publique de GitHub pour comparer votre version à la dernière release. Aucune information sur votre serveur n'est transmise. Désactivable dans la config.
 
-
-<img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d%E2%80%99%C3%A9cran%202025-01-08%20161059.png">
+Enfin, l'option `Credits` affiche une petite notification **au développeur du plugin uniquement**, s'il se connecte un jour à votre serveur. Elle peut elle aussi être désactivée dans la config.
