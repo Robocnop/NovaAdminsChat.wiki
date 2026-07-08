@@ -99,4 +99,4 @@ Le plugin dispose d'une config en **.JSON** (`plugins/NovaAdminsChat/config.json
 
 ## [🔚] Note de fin
 
-Voilà, le plugin est enfin prêt et configuré ! Si vous avez des questions, n'hésitez pas à aller consulter la section [[❓] Q&A]([3]-Q&A-(Questions-and-Answers)) d'abord avant de me ping sur Discord. Merci ;)
+Voilà, le plugin est enfin prêt et configuré ! Si vous avez des questions, n'hésitez pas à aller consulter la section [❓ Q&A](%5B3%5D-Q&A-%28Questions-and-Answers%29) d'abord avant de me ping sur Discord. Merci ;)

@@ -1,9 +1,9 @@
 **📖 NovaAdminsChat**
 
-- [[🏠] Accueil]([0]-Accueil)
-- [[⬇️] Utilisation du plugin]([1]-Utilisation-du-plugin)
-- [[✅] Contrat d'utilisation]([2]-Contrat-d'utilisation)
-- [[❓] Q&A]([3]-Q&A-(Questions-and-Answers))
+- [🏠 Accueil](%5B0%5D-Accueil)
+- [⬇️ Utilisation du plugin](%5B1%5D-Utilisation-du-plugin)
+- [✅ Contrat d'utilisation](%5B2%5D-Contrat-d'utilisation)
+- [❓ Q&A](%5B3%5D-Q&A-%28Questions-and-Answers%29)
 
 ---
 
